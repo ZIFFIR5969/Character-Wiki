@@ -31,7 +31,7 @@
 
   nav a.active {
       color: #70A5E8;
-      border-bottom: 1px solid #70A5E8;
+      border-bottom: 3px solid #70A5E8;
   }
 
   nav a:hover {
@@ -81,7 +81,7 @@
   .Hero a {
       text-decoration: none;
       color: white;
-      border: 1px solid #70A5E8;
+      border: 2px solid #70A5E8;
       padding: 10px;
       border-radius: 5px;
 
@@ -123,15 +123,30 @@
 
   }
 
+    .Discover-block {
+        display: flex;
+        justify-content: center;
+        background-color: #11151A;
+        color: white;
+        gap: 5em;
+    }
+
+    section#Discover p {
+        color: #B9C2CF;
+    }
+
   footer {
       background-color: #0e1318;
       display: flex;
       justify-content: center;
+
+      
   }
-
-  footer p {
-      color: white;
-
+  .footer-content {
+     display: flex;
+     gap: 10px;
+     color: white;
+     align-items: center;
   }
 
   html {
