@@ -10,6 +10,7 @@
       justify-content: space-evenly;
       position: sticky;
       top: 0;
+      padding: 5px;
   }
 
   ul#main {
@@ -123,22 +124,75 @@
 
   }
 
-    .Discover-block {
-        display: flex;
-        justify-content: center;
-        background-color: #11151A;
+    #characters-preview {
+        padding: 3em;
+        background-color: #14171C;
         color: white;
-        gap: 5em;
+        
+    }
+    
+section#characters-preview h2 {
+    padding-bottom: 20px;
+  }
+
+    .characters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    max-width: 900px;
+    
     }
 
-    section#Discover p {
-        color: #B9C2CF;
+    
+
+    .character-card {
+    text-decoration: none;
+     width: 80%;
+     font-size: 18px;
+     transition: 0.3s;
     }
+    
+   
+     .character-card:hover {
+        transform: scale(1.05);
+    }
+
+    .character-info {
+    padding: 18px;
+    
+    }
+
+    .character-info h3 {
+    margin: 0 0 8px;
+    color: white;
+
+    }
+
+    .character-info p {
+    color: #B9C2CF;
+
+     
+    }
+    
+    .view-all {
+    color: #70A5E8;
+    text-decoration: none;
+    transition:  0.3s ;
+     margin-top: 20px;
+     text-align: center;
+     display: block;
+     font-size: 20px;
+    }
+
+    .view-all:hover {
+    color: white;
+}
 
   footer {
       background-color: #0e1318;
       display: flex;
       justify-content: center;
+      padding: 5px;
 
       
   }
@@ -152,3 +206,107 @@
   html {
       scroll-behavior: smooth;
   }
+
+
+@media (max-width: 1440px) {
+  .characters-grid {
+    
+    grid-template-columns: repeat(3, 1fr);
+    
+    max-width: 1440px;
+   
+  }
+
+  .character-card {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media (max-width: 1024px) {
+
+  .characters-grid {
+    grid-template-columns: repeat(3, 1fr); 
+  }
+
+.character-card {
+  
+  width: 100%; 
+  
+}
+
+.character-card img {
+  width: 100%;
+  height: auto;
+}
+
+}
+
+  @media (max-width : 425px) {
+
+  nav {
+    padding:  10px;
+  }
+
+  ul#main {
+    gap: 14px; 
+  }
+
+  #logo {
+    width: 60px;
+  }
+  
+#Hero-block {
+    padding: 40px 16px 0;
+    font-size: 25px;
+  }
+
+  #Hero-text {
+    font-size: 16px;
+  }
+
+
+.characters-grid {
+  grid-template-columns: 1fr; 
+  
+}
+
+.character-card {
+  
+  width: 100%; 
+  
+}
+
+.character-card img {
+  width: 100%;
+  height: auto;
+}
+
+.view-all {
+    text-align: left;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+
+  .characters-grid {
+    grid-template-columns: 1fr; 
+  }
+
+.character-card {
+  
+  width: 100%; 
+  
+}
+
+.character-card img {
+  width: 100%;
+  height: auto;
+}
+
+}
+
+
+
+
