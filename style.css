@@ -178,12 +178,12 @@
   .view-all {
     color: #70A5E8;
     text-decoration: none;
-    transition: 0.3s;
-    margin-top: 20px;
-    text-align: center;
-    display: block;
-    font-size: 20px;
-  }
+    transition:  0.3s ;
+     margin-top: 20px;
+     text-align: center;
+     display: block;
+     font-size: 20px;
+    }
 
   .view-all:hover {
     color: white;
@@ -209,8 +209,8 @@
     scroll-behavior: smooth;
   }
 
-@media (max-width:1440px) {
-     
+
+@media (max-width: 1440px) {
   .characters-grid {
     
     grid-template-columns: repeat(3, 1fr);
@@ -243,10 +243,10 @@
 
     }
 
-    .character-card img {
-      width: 100%;
-      height: auto;
-    }
+.character-card img {
+  width: 100%;
+  height: auto;
+}
 
   }
 
@@ -310,7 +310,32 @@
       height: auto;
     }
 
-    .view-all {
-      text-align: left;
-    }
+.view-all {
+    text-align: left;
   }
+}
+
+
+@media (max-width: 768px) {
+
+
+  .characters-grid {
+    grid-template-columns: 1fr; 
+  }
+
+.character-card {
+  
+  width: 100%; 
+  
+}
+
+.character-card img {
+  width: 100%;
+  height: auto;
+}
+
+}
+
+
+
+
