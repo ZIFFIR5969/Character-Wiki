@@ -209,6 +209,23 @@
     scroll-behavior: smooth;
   }
 
+  @media (max-width: 1920px) {
+  .characters-grid {
+    
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 1920px;
+    
+
+  }
+
+  .character-card {
+    width: 350px;
+    min-width: 0;
+  }
+
+  
+}
 
 @media (max-width: 1440px) {
   .characters-grid {
@@ -225,10 +242,7 @@
     min-width: 0;
   }
 
-  .view-all {
-    margin-left: 26em;
   
-  }
 }
  
   @media (max-width: 1024px) {
@@ -277,7 +291,7 @@
     }
 
     ul#main {
-      gap: 14px;
+      gap: 12px;
     }
 
     #logo {
@@ -313,27 +327,6 @@
 .view-all {
     text-align: left;
   }
-}
-
-
-@media (max-width: 768px) {
-
-
-  .characters-grid {
-    grid-template-columns: 1fr; 
-  }
-
-.character-card {
-  
-  width: 100%; 
-  
-}
-
-.character-card img {
-  width: 100%;
-  height: auto;
-}
-
 }
 
 
