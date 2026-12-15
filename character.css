@@ -1,0 +1,108 @@
+
+#character-page {
+    background-color: #11151A;
+    color: white;
+    padding: 60px 10%;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.profile-image {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.profile-image img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.profile-content {
+    flex: 1;
+}
+
+#game-name {
+    color: #70A5E8;
+    font-size: 14px;
+}
+
+#character-name {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+#short-description {
+    color: #B9C2CF;
+    line-height: 1.6;
+}
+
+.character-details {
+    margin-top: 35px;
+}
+
+.character-details h2,
+.profile-section h2 {
+    margin-bottom: 20px;
+}
+
+.character-details p,
+.profile-section p {
+    color: #B9C2CF;
+    line-height: 1.7;
+}
+
+.character-details span {
+    color: white;
+}
+
+.profile-section {
+    max-width: 1100px;
+    margin: 70px auto 0;
+}
+
+.profile-section p {
+    line-height: 1.8;
+}
+
+
+
+@media (max-width: 700px) {
+
+    #character-page {
+        padding: 35px 20px;
+    }
+
+    .profile {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .profile-image {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .profile-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    #character-name {
+        font-size: 30px;
+    }
+
+    .character-details {
+        text-align: left;
+    }
+
+    .profile-section {
+        margin-top: 45px;
+    }
+}
